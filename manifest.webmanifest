@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Drawkid – Drawing for Toddlers & Kids",
+  "short_name": "Drawkid",
+  "description": "A safe fullscreen drawing pad for toddlers and young kids. Move the mouse or press any key to draw.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "background_color": "#F3F0FF",
+  "theme_color": "#8C6BFF",
+  "categories": ["education", "kids", "entertainment"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "screenshots": [
+    { "src": "screenshots/start-wide.png", "sizes": "1280x800", "type": "image/png", "form_factor": "wide", "label": "Drawkid start screen" },
+    { "src": "screenshots/draw-wide.png", "sizes": "1280x800", "type": "image/png", "form_factor": "wide", "label": "Drawing with rainbow, stamps and shapes" }
+  ]
+}

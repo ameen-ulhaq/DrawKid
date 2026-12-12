@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+
+  <!-- Primary SEO -->
+  <title>Drawkid – Free Drawing App for Toddlers &amp; Kids | Safe Fullscreen Doodle Pad</title>
+  <meta name="description" content="Drawkid is a free, safe drawing app for toddlers and young kids. Move the mouse or press any key to draw with 12 colourful tools in a locked fullscreen mode.">
+  <meta name="keywords" content="toddler drawing app, kids drawing app, drawing app for toddlers, baby keyboard game, toddler keyboard smash, keyboard masher for kids, kids paint online, free drawing app for kids, online doodle pad, preschool drawing game, coloring for toddlers, fullscreen kids app, offline drawing app, Drawkid">
+  <meta name="author" content="Ameen Ul Haq">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://drawkid.ameenulhaq.com/">
+
+  <!-- App / PWA -->
+  <meta name="application-name" content="Drawkid">
+  <meta name="theme-color" content="#8C6BFF">
+  <meta name="color-scheme" content="light">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Drawkid">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Drawkid">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://drawkid.ameenulhaq.com/">
+  <meta property="og:title" content="Drawkid – Free Drawing App for Toddlers &amp; Kids">
+  <meta property="og:description" content="Scribble, splash and stamp. A safe fullscreen drawing pad where every mouse move and key press makes something colourful.">
+  <meta property="og:image" content="https://drawkid.ameenulhaq.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Drawkid logo with rainbow doodles on a soft lilac background">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Drawkid – Free Drawing App for Toddlers &amp; Kids">
+  <meta name="twitter:description" content="A safe fullscreen drawing pad for little hands. 12 tools, soft colours, works offline.">
+  <meta name="twitter:image" content="https://drawkid.ameenulhaq.com/og-image.png">
+  <meta name="twitter:image:alt" content="Drawkid logo with rainbow doodles on a soft lilac background">
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Drawkid",
+    "url": "https://drawkid.ameenulhaq.com/",
+    "description": "A free, safe drawing app for toddlers and young kids. Move the mouse or press any key to draw with 12 colourful tools in a locked fullscreen mode.",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Any (web browser)",
+    "browserRequirements": "Requires JavaScript. Keyboard lock works in Chrome and Edge.",
+    "inLanguage": "en",
+    "isAccessibleForFree": true,
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "audience": { "@type": "PeopleAudience", "suggestedMinAge": 1, "suggestedMaxAge": 6 },
+    "featureList": [
+      "Draw by moving the mouse, no clicking needed",
+      "12 drawing tools: pencil, crayon, marker, paintbrush, spray, rainbow, sparkle, stamps, shapes, fill bucket, mirror, eraser",
+      "Every key press makes a colour, shape or effect",
+      "Fullscreen with keyboard lock",
+      "Grown-up exit with hold and maths check",
+      "Works offline as an installable app"
+    ],
+    "screenshot": "https://drawkid.ameenulhaq.com/og-image.png",
+    "author": { "@type": "Person", "name": "Ameen Ul Haq", "url": "https://ameenulhaq.com/" }
+  }
+  </script>
+
+  <link rel="preload" href="fonts/fredoka-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body data-screen="start">
+
+  <!-- ============ START SCREEN ============ -->
+  <section id="start" class="screen start" aria-labelledby="app-title">
+    <div class="blob blob-a" aria-hidden="true"></div>
+    <div class="blob blob-b" aria-hidden="true"></div>
+    <div class="blob blob-c" aria-hidden="true"></div>
+    <div class="blob blob-d" aria-hidden="true"></div>
+
+    <svg class="doodle doodle-left" aria-hidden="true" viewBox="0 0 360 160" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M10 120 C 40 40, 80 40, 100 100 S 160 150, 180 80 S 240 20, 260 90" stroke="#FF8A8A" stroke-width="10"/>
+      <path d="M300 40 l7 15 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2z" fill="#FFC94D" stroke="#F0A92E" stroke-width="3"/>
+    </svg>
+    <svg class="doodle doodle-right" aria-hidden="true" viewBox="0 0 300 200" fill="none" stroke-linecap="round">
+      <path d="M40 170 a110 110 0 0 1 220 0" stroke="#FF8A8A" stroke-width="12"/>
+      <path d="M62 170 a88 88 0 0 1 176 0" stroke="#FFC94D" stroke-width="12"/>
+      <path d="M84 170 a66 66 0 0 1 132 0" stroke="#5ED3A5" stroke-width="12"/>
+      <path d="M106 170 a44 44 0 0 1 88 0" stroke="#5AB8FF" stroke-width="12"/>
+      <circle cx="30" cy="40" r="5" fill="#A98BFF"/>
+      <circle cx="52" cy="22" r="4" fill="#FF8FCB"/>
+      <circle cx="270" cy="30" r="6" fill="#5AB8FF"/>
+    </svg>
+
+    <header class="start-top">
+      <button type="button" class="pill-link" data-open="info">Grown-ups</button>
+      <span class="pill-note" id="browser-note">Best in Chrome or Edge</span>
+    </header>
+
+    <main class="start-main">
+      <h1 id="app-title" class="wordmark" aria-label="Drawkid"><span>D</span><span>r</span><span>a</span><span>w</span><span>k</span><span>i</span><span>d</span></h1>
+      <p class="tagline">Scribble, splash and stamp. Made for little hands.</p>
+      <button type="button" id="start-btn" class="start-btn" aria-describedby="start-help">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="16" r="1.2"/></svg>
+        <span>Tap to start</span>
+      </button>
+      <p class="enter-hint" aria-hidden="true">or press <kbd>Enter</kbd></p>
+      <p id="start-help" class="start-help">Goes fullscreen and locks the keyboard. Grown-ups: press and hold the lock in the top-right corner for 3 seconds to leave.</p>
+    </main>
+
+    <footer class="start-chips">
+      <span>Fullscreen</span><span>Keyboard lock</span><span>12 drawing tools</span><span>Works offline</span>
+    </footer>
+  </section>
+
+  <!-- ============ DRAWING SCREEN ============ -->
+  <section id="draw" class="screen draw" aria-label="Drawing" hidden>
+    <aside class="rail" aria-label="Tools">
+      <div class="rail-logo" aria-hidden="true">Drawkid</div>
+      <div class="tools" id="tools"></div>
+      <div class="rail-sep" aria-hidden="true"></div>
+      <div class="sizes" id="sizes"></div>
+    </aside>
+
+    <div class="stage">
+      <div class="paper" id="paper">
+        <canvas id="paper-canvas" aria-label="Drawing paper" role="img"></canvas>
+        <canvas id="fx-canvas" aria-hidden="true"></canvas>
+
+        <div class="status" aria-live="polite">
+          <span class="status-dot" id="status-dot"></span>
+          <span id="status-tool">Rainbow brush</span>
+          <span class="status-size" id="status-size">M</span>
+        </div>
+
+        <button type="button" class="hold-exit" id="hold-exit" aria-label="Grown-up exit: press and hold for 3 seconds">
+          <svg class="hold-ring" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="23"/></svg>
+          <svg class="hold-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+        </button>
+
+        <div class="toast" id="toast">Move the mouse to draw · Press any key for a new tool</div>
+      </div>
+
+      <div class="palette" id="palette" role="group" aria-label="Colours"></div>
+    </div>
+  </section>
+
+  <!-- ============ GROWN-UP GATE ============ -->
+  <div class="overlay" id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title" hidden>
+    <div class="card gate-card">
+      <div class="card-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="16" r="1.2"/></svg>
+      </div>
+
+      <div class="gate-step" id="gate-question">
+        <h2 id="gate-title">Grown-ups only</h2>
+        <p class="muted">Answer to unlock the grown-up menu.</p>
+        <div class="question" id="question">What is 4 + 3?</div>
+        <div class="answers" id="answers"></div>
+        <button type="button" class="text-btn" data-close="gate">Back to drawing</button>
+      </div>
+
+      <div class="gate-step" id="gate-menu" hidden>
+        <h2>Grown-up menu</h2>
+        <div class="menu">
+          <button type="button" class="menu-btn" data-action="resume">Keep drawing</button>
+          <button type="button" class="menu-btn" data-action="new">New page</button>
+          <button type="button" class="menu-btn" data-action="save">Save picture</button>
+          <button type="button" class="menu-btn" data-action="sound" id="sound-btn">Sound: on</button>
+          <button type="button" class="menu-btn menu-exit" data-action="exit">Exit Drawkid</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ GROWN-UPS INFO ============ -->
+  <div class="overlay" id="info" role="dialog" aria-modal="true" aria-labelledby="info-title" hidden>
+    <div class="card info-card">
+      <div class="info-head">
+        <h2 id="info-title">For grown-ups</h2>
+        <button type="button" class="text-btn" data-close="info">Close</button>
+      </div>
+      <div class="info-cols">
+        <section>
+          <h3>What each key does</h3>
+          <dl class="keymap">
+            <dt>Mouse move</dt><dd>Draws with the current tool. No clicking needed.</dd>
+            <dt>Click or tap</dt><dd>Drops a stamp, splash or fill right there.</dd>
+            <dt>A – Z</dt><dd>Picks a new colour.</dd>
+            <dt>1 – 9</dt><dd>Stamps a shape: star, heart, circle, flower, sun, fish, car, cloud, moon.</dd>
+            <dt>Space</dt><dd>Next drawing tool.</dd>
+            <dt>Arrows · wheel</dt><dd>Bigger or smaller brush.</dd>
+            <dt>Enter</dt><dd>Rainbow burst.</dd>
+            <dt>Any other key</dt><dd>A little sparkle, so no key is ever dead.</dd>
+          </dl>
+        </section>
+        <section>
+          <h3>How to lock it fully</h3>
+          <p>Drawkid goes fullscreen and locks the keyboard in Chrome and Edge. Your computer still keeps a few keys for itself, like Ctrl + Alt + Delete, and holding Esc is the browser's own way out.</p>
+          <ul>
+            <li><strong>Windows or Mac:</strong> open Chrome with <code>--kiosk</code> and the Drawkid address, or install Drawkid as an app.</li>
+            <li><strong>iPad or iPhone:</strong> turn on Guided Access in Accessibility settings.</li>
+            <li><strong>Android:</strong> use App pinning (screen pinning) in Security settings.</li>
+          </ul>
+          <p>To leave, press and hold the lock in the top-right corner for 3 seconds, then answer the maths question.</p>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <noscript>
+    <div class="noscript">Drawkid needs JavaScript to draw. Please turn it on in your browser settings.</div>
+  </noscript>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
